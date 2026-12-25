@@ -2,7 +2,11 @@
 
 I use Excel to analyze sales performance across months, products and regions. This updated dashboard uses the 489 transaction records from my original Sales Data workbook, covering January–June 2024.
 
-![Rendered Excel dashboard](dashboard_preview.png)
+![Data-derived interactive dashboard design](interactive_preview.png)
+
+**[Explore the interactive dashboard](dashboard.html)** — download the HTML file and open it in a browser. Use the filter and Reset button to explore the calculated views offline.
+
+[View the redesigned Excel workbook preview](dashboard_preview.png). The native workbook and the additional browser dashboard use the same source data but offer different filters.
 
 ## Project results
 
