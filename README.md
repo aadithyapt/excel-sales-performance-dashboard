@@ -1,77 +1,34 @@
-# Sales Dashboard 📊
+# Interactive sales performance dashboard
 
-This repository contains an interactive **Sales Dashboard** built in Microsoft Excel. The dashboard is designed to analyze and visualize sales data dynamically, enabling users to gain insights into sales trends, performance, and regional distributions. 
+I use Excel to analyze sales performance across months, products and regions. This updated dashboard uses the 489 transaction records from my original Sales Data workbook, covering January–June 2024.
 
----
+![Rendered Excel dashboard](dashboard_preview.png)
 
-## 📁 Repository Structure
+## Project results
 
-- **`dashboard.xlsx`**: The Excel file containing the complete sales dashboard.
-- **`images/`**: Screenshots of the dashboard and charts for quick reference.
-- **`data/sales-data.xlsx`**: Sample dataset used to create the dashboard.
+| KPI | Value |
+|---|---:|
+| Transactions | 489 |
+| Total sales (source currency) | 2,591,268.62 |
+| Units sold | 5,224 |
+| Average sale per transaction | 5,299.12 |
 
----
+May has the highest monthly sales in this sample, West leads regional sales, and Mouse is the leading product by total sales.
 
-## 📊 Dashboard Features
+## Download and explore
 
-The Sales Dashboard contains the following components:
+- **[Interactive Excel dashboard](Sales_Performance_Dashboard.xlsx)** — select Month and Product on the Dashboard tab. Formulas update KPI cards, source summaries and three editable Excel charts.
+- [CSV dataset](sales_data.csv) — the 489 original sales transactions.
+- [Original Excel dashboard with slicers](.Sales_Dashboard.xlsx) and [original data workbook](.Sales_Data.xlsx) — preserved unchanged.
 
-### 🔄 **Interactive Slicers**
-- **Months**: Filter data by a specific month or range of months.
-- **Products**: Filter data by specific product categories.
+The updated workbook has three sheets: Dashboard, Analysis, and Data. I use SUMIFS and COUNTIFS to calculate filtered results, and Excel data validation for the two interactive controls. The original workbook has native slicers; I preserved it and added a refreshed dropdown-driven dashboard that avoids the original region pie's grand-total duplication.
 
-### 📈 **Charts**
-1. **Sales by Month**: Monthly sales trends over time.
-2. **Sales by Top 5 Salespersons**: Highlights the top-performing salespeople.
-3. **Sales by Region**: Displays sales distribution across different regions.
-4. **Sales by Region and Month**: Combines regional and temporal data for detailed insights.
-5. **Region and Units Sold**: Visualizes unit sales by region.
+Open the .xlsx in Microsoft Excel to use the dropdowns, view chart bindings and examine the formula-based analysis. The new dashboard was rendered and tested with All and January/Laptop selections; native Excel desktop behavior has not been independently tested here.
 
----
+## Data fields
 
-## 🗂️ Dataset Description
+Date, Month, Region, Salesperson, Product, Units Sold, Unit Price and Total Sales. Total Sales is taken from the original dataset as supplied. Source currency is not specified in that workbook.
 
-The dataset used in this project contains the following columns:
-- **Date**: The date of each sales transaction.
-- **Month**: Extracted from the Date column to analyze monthly trends.
-- **Region**: Geographic region where the sales occurred.
-- **Salesperson**: The name of the salesperson who made the sale.
-- **Product**: Product category or name.
-- **Units Sold**: The number of units sold.
-- **Unit Price**: Price per unit.
-- **Total Sales**: Calculated as `Units Sold * Unit Price`.
+## Connect with me
 
----
-
-
-
-## 🛠️ Tools Used
-
-- **Microsoft Excel**: For data visualization and dashboard creation.
-- **Slicers**: For interactive filtering.
-- **Charts**: For data representation.
-
----
-
-## 💡 Insights Gained
-
-- **Top Sales Regions**: Identified regions with the highest sales.
-- **Sales Trends**: Analyzed how sales vary across months and products.
-- **Performance Evaluation**: Highlighted top-performing salespeople.
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! If you'd like to suggest improvements or add more features, feel free to fork this repository and open a pull request.
-
----
-
-
-
-## 📧 Contact
-
-For any questions or feedback, feel free to reach out:
-- Email: aadithyapt1648@gmail.com.com
-- LinkedIn: [LinkedIn](www.linkedin.com/in/adithyapt)
-
+[LinkedIn](https://www.linkedin.com/in/adithyapt/) · [GitHub](https://github.com/aadithyapt)
